@@ -24,6 +24,7 @@
             font-size: 20px;
             font-weight: bold;
             color: white;
+            text-decoration: none;
         }
 
         nav ul{
@@ -40,16 +41,16 @@
 </head>
 <body>
     <header>
-        <div class="logo"><h1>Ecommerce</h1></div>
+        <a class="logo" href="{% url 'home' %}"><h1>Ecommerce</h1></a>
         <nav>
             <ul>
-                <li><a href="products/" >Products</a></li>
-                <li><a href="products/category/" >Category</a></li>
-                <li><a href="products/cart/" >Cart</a></li>
-                <li><a href="orders/" >Orders</a></li>
-                <li><a href="accounts/login/" >Login</a></li>
-                <li><a href="accounts/register/" >Register</a></li>
-                <li><a href="accounts/profile/" >Profile</a></li>
+                <li><a href="{% url 'product_list' %}" >Products</a></li>
+                <li><a href="{% url 'category' %}" >Category</a></li>
+                <li><a href="{% url 'cart' %}" >Cart</a></li>
+                <li><a href="{% url 'orders' %}" >Orders</a></li>
+                <li><a href="{% url 'login' %}" >Login</a></li>
+                <li><a href="{% url 'register' %}" >Register</a></li>
+                <li><a href="{% url 'profile' %}" >Profile</a></li>
             </ul>
         </nav>
     </header>    

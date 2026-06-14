@@ -65,7 +65,7 @@ def product_list(req):
             'discountPrice' : 5000,
             'originalPrice': 5500,
             'quantity' : 12,
-        },
+        }, 
     ]
     }
     return render(req , 'products/product_list.html' , context)

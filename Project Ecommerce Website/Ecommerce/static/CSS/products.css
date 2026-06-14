@@ -305,8 +305,14 @@ span{
     align-items: center;
     font-family: 'Montserrat';
     font-weight: 700;
+    text-decoration: none;
     border: none;
     cursor: pointer;
+}
+
+.category-item-name-and-view-btn .view-products-btn:hover{
+    background-color: hsl(158, 36%, 24%);
+    color: white;
 }
 
 .category-items-container{
